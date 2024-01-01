@@ -29,5 +29,26 @@ Following fundamental rules are the cornerstones of the technical writing field,
 ![image](https://github.com/ssamag/technical-writing/assets/80880193/0abf6192-b178-4adc-928b-2b4e7c44a26e)
 
 _Figure 2-Essential Guidelines in Technical Writing_
+# Types of Technical Writing
+Technical writing is the umbrella term for many document forms, each with a distinct audience and function. Here are some common types of technical writing:
+* **User Manuals and Guides:** User manuals and guides are integral to technical writing. They deliver precise instructions for using products/services. They provide step-by-step procedures and troubleshooting tips to enhance user understanding and experience.
+* **Web Contents and Blogs:** Web content encompasses the written, visual, or multimedia information available on websites. In technical writing, web content is carefully created to deliver valuable and pertinent information to a specific audience. 
+
+  Blogs are a type of web content that often goes deeper into discussions and insights. In technical writing, blogs cover various topics related to a 
+  specific field or industry.
+* **Technical Reports:** Technical reports are detailed documents that communicate findings, research, or project outcomes. They use a structured format, including sections like introduction, methodology, results, and conclusions to communicate effectively in professional and academic settings.
+* **Training Materials:** Technical writers craft training materials, including manuals, handbooks, and multimedia resources, aiming to facilitate comprehensive learning and understanding of specific subjects or skills within training programs.
+* **Proposals:** In technical writing, a proposal is a document that shares a plan, idea, or project with decision makers. It may include proposing a new project, suggesting a process change, or asking for approval to buy something, it's crucial to create a well-crafted proposal.
+* **Policy and Procedures:** In technical writing, policies and procedures are essential components for maintaining consistency, clarity, and efficiency within an organization.
+* **Release Notes:** Release notes are important documents in technical writing. They provide information to users about software updates, improvements, fixes, and new features. These notes act as a communication tool between the software development team and end-users, helping users understand the changes and enhancements in a specific release.
+* **Case Studies:** Case studies in technical writing are like stories that show how a specific technology or solution works in real situations. They help readers see the practical application of a product or service and highlight its benefits. Essentially, case studies are useful for explaining and convincing people about the real-world advantages of topic.
+* **API Documentation:** API documentation is a guide in technical writing that explains how to use and connect to an Application Programming Interface (API). It's vital for developers to grasp the features, methods, parameters, and processes of an API.
+
+![image](https://github.com/ssamag/technical-writing/assets/80880193/be89cff8-0112-42f3-8e31-49e3cef59324)
+
+
+_Figure 3-Types of Technical Writing_
+
+
 
 

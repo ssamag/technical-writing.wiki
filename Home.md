@@ -1,14 +1,18 @@
-<div align="left">
-    <table >
-     <tr>
-        <td>Cloud computing services are offered in the form of three different models: infrastructure as a service (IaaS), platform as a service (PaaS), and software as a service (SaaS). Each of them provides different levels of control, flexibility, and management.
+# Code to Document - The Ultimate Guide to Technical Writing
+> *Technical writing serves as a bridge between complex ideas and their intended audience.*
+# Introduction
+Technical communication must be done with extreme precision and effectiveness in today's world of constant innovation and improvement. Technical writing helps to make complicated topics in science, technology, and complex information easier to understand. It's important for creating clear and straightforward documents.
 
-Infrastructure as a Service (IaaS): This model allows you to rent all the required infrastructure from the cloud provider. Infrastructure may include servers, storage, VMs, and networking. It provides complete control over running your middleware and applications on top of the cloud-provided infrastructure. It resembles traditional on-premises infrastructure, making it a great alternative to replacing your on-premises infrastructure. Examples of IaaS are Amazon EC2, Google Compute Engine (GCE), Azure, and Digital Ocean. This is the cheapest option among all three models.
-Platform as a Service (Paas): In this model, the cloud provider will provide a ready-to-use development environment. The cloud provider will take care of the underlying infrastructure and middleware. This makes a developer’s life easy as it helps to create applications quickly without worrying about the underlying infrastructure. This option is more expensive than IaaS but cheaper than SaaS. Examples of PaaS are AWS Elastic Beanstalk, AWS Lambda, and Cloud SQL DB from Google Cloud. PaaS = IaaS + Middleware.
-Software as a Service (SaaS): In this model, the service provider will provide a complete product, which will be managed by the service provider. The service provider will take care of the underlying infrastructure, middleware, and application itself. These ready-to-use products can be subscribed to or purchased from a service provider. This option is the most expensive compared to IaaS and PaaS. Examples of SaaS are Gmail, Microsoft 365, Zoom, and AWS Rekognition. SaaS = PaaS + IaaS.
-</td>
-        <td>![image](https://github.com/ssamag/technical-writing/assets/80880193/835f9144-d499-41ee-807c-cbef7312b487)</b></td>
-     </tr>     
-    </table>
-    </div>
+Technical writing is a specific type of technical communication used to clearly communicate difficult knowledge in science, technology, and other subjects by simplifying it. In fields like software development, engineering, and medicine, it is very important.
+# Defining Technical Writing
+> *Technical writing is fundamentally the art and science of converting difficult technical information into language that is understandable and relevant for a particular audience.*
 
+Technical writers are responsible for communicating information in a way that makes it easier to comprehend, use, and apply. Their work extends beyond simple documentation. Technical writers are essential in simplifying complex ideas for a wide audience of readers, whether they are writing user manuals, reports, specifications, or other types of documentation.
+# Key Importance of Technical Writing
+* **Simplifying Complexity:** In a rapidly evolving world marked by constant innovations, technical writing plays a pivotal role in untangling complexity. The skill involves making complex technical details easy to understand. This clarity is invaluable, ensuring that end-users, stakeholders, and collaborators can effectively comprehend and apply information.
+* **Ensuring Compliance and Consistency:** Technical writing is essential for compliance in industries governed by regulations and standards. Making sure to follow set standards promotes consistency and accuracy in company documentation. This increases overall organizational efficiency while also guaranteeing regulatory compliance.
+* **User Centric Communication:** Technical writing is not just about technical details; it's also about knowing what the end users require. Technical writers adjust their communication to the audience's degree of knowledge. Whether it's for a software handbook or an engineering specification, making sure the content is understandable and easy to use.
+* **Knowledge Sharing and Retention:** Within enterprises, technical documentation act as knowledge repositories. They ensure the smooth transmission of knowledge between teams and generations through the documentation of protocols, guidelines, and best practices.A company's investment in knowledge continuity can be shown in the quality of its technical documentation.
+![image](https://github.com/ssamag/technical-writing/assets/80880193/6ad6a089-fa57-4d67-9da2-09358ab5b4b4)
+
+_Figure 1-Key Importance of Technical Writing_
